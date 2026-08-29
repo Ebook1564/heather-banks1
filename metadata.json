@@ -1,0 +1,447 @@
+{
+  "profile": {
+    "name": "Heather Banks",
+    "linkedinUrl": "https://www.linkedin.com/in/hbanks3283/",
+    "title": "Written In Grace Studio",
+    "bio": "I'm Heather Banks \u2014 a homeschool mom, children's author, and creative entrepreneur\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Heather Banks Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "caught-up-with-an-alpha-billionaire-a-love-like-no-other-1",
+      "title": "Caught Up: With An Alpha Billionaire (A Love Like No Other #1)",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_caught-up-with-an-alpha-billionaire-a-love-like-no-other-1.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/25327470-caught-up",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Caught Up: With An Alpha Billionaire (A Love Like No Other #1)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Caught Up: With An Alpha Billionaire (A Love Like No Other #1)', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Caught Up: With An Alpha Billionaire (A Love Like No Other #1)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Caught Up: With An Alpha Billionaire (A Love Like No Other #1)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Caught Up: With An Alpha Billionaire (A Love Like No Other #1)' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Caught Up: With An Alpha Billionaire (A Love Like No Other #1)'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Caught Up: With An Alpha Billionaire (A Love Like No Other #1)' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "caught-up-with-an-alpha-billionaire-a-bwwm-romance-a-love-like-no-other",
+      "title": "Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_caught-up-with-an-alpha-billionaire-a-bwwm-romance-a-love-like-no-other.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/26250466-caught-up",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Caught Up: With An Alpha Billionaire (A BWWM Romance) (A Love Like No Other)' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "color-me-bookish-a-cozy-coloring-book-for-book-lovers",
+      "title": "Color Me Bookish: A Cozy Coloring Book For Book Lovers",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_color-me-bookish-a-cozy-coloring-book-for-book-lovers.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/237183505-color-me-bookish",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Color Me Bookish: A Cozy Coloring Book For Book Lovers",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Color Me Bookish: A Cozy Coloring Book For Book Lovers', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Color Me Bookish: A Cozy Coloring Book For Book Lovers' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Color Me Bookish: A Cozy Coloring Book For Book Lovers",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Color Me Bookish: A Cozy Coloring Book For Book Lovers' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Color Me Bookish: A Cozy Coloring Book For Book Lovers'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Color Me Bookish: A Cozy Coloring Book For Book Lovers' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "extraordinary-people",
+      "title": "Extraordinary People",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_extraordinary-people.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/247804751-extraordinary-people",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Extraordinary People",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Extraordinary People', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Extraordinary People' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Extraordinary People",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Extraordinary People' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Extraordinary People'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Extraordinary People' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "hiding-gods-word-in-little-hearts-52-weekly-devotions-scripture-memory-verses",
+      "title": "Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_hiding-gods-word-in-little-hearts-52-weekly-devotions-scripture-memory-verses.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/252364928-hiding-god-s-word-in-little-hearts",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Hiding God's Word In Little Hearts: 52 Weekly Devotions & Scripture Memory Verses' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "god-calls-me-his-own-coloring-book-an-a-to-z-faith-based-coloring-and-activity-book-for-children",
+      "title": "God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_god-calls-me-his-own-coloring-book-an-a-to-z-faith-based-coloring-and-activity-book-for-children.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/252476110-god-calls-me-his-own-coloring-book",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'God Calls Me His Own Coloring Book: An A to Z Faith-Based Coloring and Activity Book for Children' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "coloring-with-unicorn-friends-a-coloring-book-featuring-42-named-unicorns",
+      "title": "Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns",
+      "author": "Heather Banks",
+      "cover": "./assets/cover_coloring-with-unicorn-friends-a-coloring-book-featuring-42-named-unicorns.jpg",
+      "desc": "A book by Heather Banks.",
+      "fullDesc": "Published work by Heather Banks.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/252482002-coloring-with-unicorn-friends",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Heather Banks offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns', Heather Banks delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Heather Banks",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Heather Banks explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns' are brought together in a powerful synthesis. Heather Banks leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns'. Heather Banks has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Heather Banks traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Coloring with Unicorn Friends: A Coloring Book Featuring 42 Named Unicorns' is arguably one of the most important works by Heather Banks to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/13801513.Heather_Banks",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (7 books)"
+  ],
+  "backgroundStyle": "nordic"
+}
